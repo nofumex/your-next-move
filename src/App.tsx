@@ -6,7 +6,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Services from "./pages/Services";
 import Calculator from "./pages/Calculator";
-import Portfolio from "./pages/Portfolio";
 import Reviews from "./pages/Reviews";
 import Contacts from "./pages/Contacts";
 import Dashboard from "./pages/Dashboard";
@@ -24,7 +23,6 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/services" element={<Services />} />
           <Route path="/calculator" element={<Calculator />} />
-          <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/reviews" element={<Reviews />} />
           <Route path="/contacts" element={<Contacts />} />
           <Route path="/dashboard" element={<Dashboard />} />

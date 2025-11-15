@@ -12,7 +12,6 @@ const Navigation = () => {
     { href: "/", label: "Главная" },
     { href: "/services", label: "Услуги" },
     { href: "/calculator", label: "Калькулятор" },
-    { href: "/portfolio", label: "Примеры работ" },
     { href: "/reviews", label: "Отзывы" },
     { href: "/contacts", label: "Контакты" },
   ];

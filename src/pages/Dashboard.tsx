@@ -18,8 +18,8 @@ const Dashboard = () => {
     {
       id: "ORD-001",
       date: "2024-11-15",
-      from: "Москва, ул. Арбат, д. 10",
-      to: "Москва, ул. Ленина, д. 25",
+      from: "Москва",
+      to: "Санкт-Петербург",
       status: "completed",
       price: 8500,
       paid: true,
@@ -27,8 +27,8 @@ const Dashboard = () => {
     {
       id: "ORD-002",
       date: "2024-11-20",
-      from: "Москва, пр-т Мира, д. 45",
-      to: "Подмосковье, г. Химки",
+      from: "Екатеринбург",
+      to: "Новосибирск",
       status: "in_progress",
       price: 15000,
       paid: true,
@@ -36,8 +36,8 @@ const Dashboard = () => {
     {
       id: "ORD-003",
       date: "2024-11-25",
-      from: "Москва, ул. Тверская, д. 5",
-      to: "Москва, ул. Новая, д. 12",
+      from: "Казань",
+      to: "Нижний Новгород",
       status: "pending",
       price: 12000,
       paid: false,
